@@ -1,0 +1,377 @@
+.dropdown:hover .dropdown-menu{
+    display: block;
+    margin-top: 0.3rem ;
+    animation: fadeIn 0.3s ease;
+}
+.dropdown-menu{
+    display: none;
+    transition: all 0.2s ease;
+}
+@keyframes fadeIn {
+    from{ opacity: 0; transform: translateY(5px);}
+    to{opacity:1; transform: translateY(0px);}
+}
+.text-icon{color:black}
+.text-icon:hover{
+    color: red;
+}
+.custom-dropdown {
+    left: 50% !important;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  .red{
+    border-top: 4px solid red; /* البوردر الأحمر من الأعلى */
+  }
+
+  .red-hover {
+    transition: all 0.3s ease;
+  }
+  
+  .red-hover:hover {
+    color: red !important;
+  }
+  .custom-left-dropdown {
+    left: 0 !important;
+  
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+  ._blank:hover {
+    color: red;
+    cursor: pointer;
+    text-shadow: 2px 2px 2px;
+  }
+  .promo-card {
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+   
+  }
+  .promo-card:hover {
+    transform: translateY(-10px);
+    cursor: pointer;
+  }
+  .hot-deals-container {
+    position: relative;
+    border: 1px solid #ccc;
+    border-top: 3px solid rgb(255, 0, 43);
+    padding-top: 30px;
+    margin-top: 50px;
+
+  }
+
+  .hot-deals-label {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    background-color: rgb(255, 0, 43);
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%); 
+  }
+  .hot-deals-container-1 {
+    position: relative;
+    border: 1px solid #ccc;
+    border-top: 3px solid rgb(12, 94, 43); 
+    padding-top: 30px;
+    margin-top: 50px;
+
+  }
+
+  .hot-deals-label-1 {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    background-color: rgb(12, 94, 43);
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%); 
+  }
+  .hot-deals-container-2 {
+    position: relative;
+    border: 1px solid #ccc;
+    border-top: 3px solid orange;
+    padding-top: 30px;
+    margin-top: 50px;
+
+  }
+
+  .hot-deals-label-2 {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    background-color:orange;
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%); 
+  }
+  /* inmation */
+  .animated-caption-1 {
+    opacity: 0;
+    transform: translateY(-625px);
+    transition: all 1.5s ease-in-out;
+  }
+
+  .carousel-item.active .animated-caption-1 {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  /* 1 */
+  .animated-caption-2 {
+    opacity: 0;
+    transform: translateY(-400px);
+    transition: all 0.8s ease-in-out;
+  }
+
+  .carousel-item.active .animated-caption-2 {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  /* 2 */
+  .animated-caption-3 {
+    opacity: 0;
+    transform: translateY(-100px);
+    transition: all 0.4s ease-in-out;
+  }
+
+  .carousel-item.active .animated-caption-3 {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  /* 3 */
+  /* end animition */
+  /* الحواف المدورة */
+  .carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%; /* يجعلها دائرية */
+    background-color: #333;
+    border: 1px solid #ff0000;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+  }
+
+  .carousel-indicators .active {
+    background-color: #fff;
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  .carousel-item {
+    transition: transform 0.5s ease-in-out, opacity 0.8s ease-in-out;
+  }
+    /* انهاء الحواف دائرية */
+/* تثبيت قايمة بنص  */
+.dropdown-menu {
+  left:280% !important;
+  transform: translateX(-50%) !important;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+.nav-item:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+/* cate */
+.dropdown-menu-1 {
+  left:50% !important;
+  transform: translateX(-50%) !important;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.nav-item:hover .dropdown-menu-1 {
+  opacity: 1;
+  visibility: visible;
+}
+/* acss.. */
+.dropdown-menu-2 {
+  left:-50% !important;
+  transform: translateX(-50%) !important;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.nav-item:hover .dropdown-menu-2 {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* تحميل صفحة  */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: white;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #f44336;
+  border-right: 5px solid #ffeb3b;
+  border-bottom: 5px solid #2196f3;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Hover Effect --------------------------------------------------*/
+.hover-box {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.hover-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  color: white;
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: all 0.4s ease;
+}
+.hover-box:hover .hover-overlay {
+  opacity: 1;
+}
+
+/* Unique Effects */
+.hover-effect-1:hover img { transform: scale(1.1); transition: transform 0.3s ease; }
+.hover-effect-2:hover img { filter: grayscale(100%); transition: filter 0.3s ease; }
+.hover-effect-3:hover img { opacity: 0.5; transition: opacity 0.3s ease; }
+.hover-effect-4:hover img { transform: rotate(3deg); transition: transform 0.3s ease; }
+.hover-effect-5:hover img { transform: translateY(-10px); transition: transform 0.3s ease; }
+.hover-effect-6:hover img { filter: brightness(80%); transition: filter 0.3s ease; }
+.hover-effect-7:hover img { transform: scale(1.05) rotate(-1deg); transition: transform 0.3s ease; }
+.hover-effect-8:hover img { filter: sepia(60%); transition: filter 0.3s ease; }
+.hover-effect-9:hover img { filter: hue-rotate(90deg); transition: filter 0.3s ease; }
+.hover-effect-10:hover img { transform: scale(1.15) rotate(5deg); transition: transform 0.3s ease; }
+.hover-effect-11:hover img { filter: invert(100%); transition: filter 0.3s ease; }
+.hover-effect-12:hover img { transform: translateX(10px); transition: transform 0.3s ease; }
+
+/* Dropdown submenu */
+.dropdown-hover {
+  position: relative;
+  cursor: pointer;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: #343a40;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 160px;
+  border-left: 2px solid #dc3545;
+  z-index: 1000;
+}
+
+.dropdown-hover:hover .submenu {
+  display: block;
+}
+
+/* Submenu items */
+.submenu li {
+  padding: 10px;
+  font-size: 13px;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.submenu li:hover {
+  background-color: #495057;
+}
+
+/* Arrow icon */
+.submenu-arrow {
+  float: right;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* Hover effect for all sidebar links */
+.sidebar-link {
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #dc3545;
+  padding-left: 10px;
+}
+/* SIDEBAR */
+.sidebar-link {
+  position: relative;
+}
+.mega-menu-2 {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 300px;
+  display: none;
+  z-index: 99999;
+  border-radius: 0 6px 6px 0;
+}
+
+.dropdown-hover:hover .mega-menu-2 {
+  display: block;
+}
+.mega-menu-1 {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 600px;
+  display: none;
+  z-index: 99999;
+  border-radius: 0 6px 6px 0;
+}
+
+.dropdown-hover:hover .mega-menu-1 {
+  display: block;
+}
+.mega-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 880px;
+  display: none;
+  z-index: 99999;
+  border-radius: 0 6px 6px 0;
+}
+
+.dropdown-hover:hover .mega-menu {
+  display: block;
+}
+.product-icons {
+  z-index: 10;
+  pointer-events: auto;
+}
+.hover-show {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.card:hover .hover-show {
+  opacity: 1;
+}

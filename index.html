@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="./ALL-images/icon2-removebg-preview.png" type="image/png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icon-css/css/flag-icon.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Lobster&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  body{
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+.red-hover:hover {
+  color: red;
+  background-color: transparent; 
+}
+
+</style>    
+<title>Max Shop</title>
+</head>
+<body>
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+<!-- ✅ Top Bar --> 
+ <div class="container-fluid ">
+<div class="bg-secondary-subtle py-1 border-bottom  ">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-none d-lg-flex align-items-center gap-4 ">
+        <span style="background-color: orange; font-size: 13px ;" class="text-light px-2 fw-bold me-2 py-0">Tomorrow</span>
+        <span style="background-color: orange; font-size: 13px ;" class="text-light px-2 fw-bold me-2 py-0">This Weak</span>
+        <span style="background-color: orange; font-size: 13px ;" class="text-light px-2 fw-bold me-2 py-0">Tomorrow</span>
+      </div>
+      <div style="font-size: 13px ;" class="d-none d-lg-flex gap-4 align-items-center ">
+        <!-- Account -->
+        <div  class="dropdown">
+          <a href="#" class="dropdown-toggle text-decoration-none text-dark" id="accountDropdown" data-bs-toggle="dropdown">
+            <i class="bi bi-person-fill me-1 red-hover"></i><span class="red-hover"> My Account</span>
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="accountDropdown">
+            <li><a href="#" class="dropdown-item red-hover"><i class="bi bi-person me-2"></i>Register</a></li>
+            <li><a href="#" class="dropdown-item red-hover"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+          </ul>
+        </div>
+        <!-- Wishlist -->
+        <a href="#" class="text-decoration-none text-dark red-hover">
+          <i class="bi bi-heart-fill me-1"></i> Wishlist (2)
+        </a>
+        <!-- Currency -->
+        <div class="dropdown red-hover">
+          <a href="#" class="dropdown-toggle text-decoration-none text-dark" id="currencyDropdown" data-bs-toggle="dropdown">
+            <i class="bi bi-cash-coin me-1 red-hover"></i><span class="red-hover" > US Dollar</span>
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+            <li><a href="#" class="dropdown-item red-hover">€ Euro</a></li>
+            <li><a href="#" class="dropdown-item red-hover">£ Pounds</a></li>
+            <li><a href="#" class="dropdown-item red-hover">$ US Dollar</a></li>
+          </ul>
+        </div>
+        <!-- Language -->
+        <div class="dropdown">
+          <a href="#" class="dropdown-toggle text-decoration-none text-dark" id="languageDropdown" data-bs-toggle="dropdown">
+            <span  class="flag-icon flag-icon-gb me-1 red-hover"></span> <span class="red-hover">English</span> 
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+            <li><a href="#" class="dropdown-item red-hover"><span class="fi fi-us me-2"></span>English</a></li>
+            <li><a href="#" class="dropdown-item red-hover"><span class="fi fi-lb me-2"></span>Arabic</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Mobile Dropdown -->
+      <div class="d-lg-none">
+        <div class="dropdown">
+          <button class="btn btn-outline-secondary dropdown-toggle  transition-hover link-warning" data-bs-toggle="dropdown">Menu</button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a href="#" class="dropdown-item"><i class="bi bi-person"></i> Register</a></li>
+            <li><a href="#" class="dropdown-item"><i class="bi bi-box-arrow-in-right"></i> Login</a></li>
+            <li><a href="#" class="dropdown-item"><i class="bi bi-heart-fill"></i> Wishlist (2)</a></li>
+            <li><a href="#" class="dropdown-item">€ Euro</a></li>
+            <li><a href="#" class="dropdown-item">£ Pounds</a></li>
+            <li><a href="#" class="dropdown-item">$ US Dollar</a></li>
+            <li><a href="#" class="dropdown-item"><span class="fi fi-us me-2"></span>English</a></li>
+            <li><a href="#" class="dropdown-item"><span class="fi fi-lb me-2"></span>Arabic</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+
+ 
+
+
+
+  <!-- ✅ Main Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light ">
+    <div class="container mt-4 mb-4">
+      <!-- شعار الموقع -->
+      <a href="#"><img src="./ALL-images/img(home)/theme_logo(Navbar).png" alt="Logo"></a>
+  
+      <!-- زر القائمة للهاتف -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- محتوى القائمة -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-2 fw-bold  custom-dropdown" style="margin-left: 10rem;">
+  
+          <!-- Home -->
+          <li class="nav-item">
+            <a style="margin-top: 5px;" class="nav-link text-dark link-warning " href="index.html">HOME</a>
+          </li>
+          <!-- FEATURES (Dropdown ضخم) -->
+          <li class="nav-item dropdown position-relative">
+            <button class="btn mt-2 fw-bold text-dark border-0 dropdown-toggle transition-hover link-warning"
+              data-bs-auto-close="false" id="featuresDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+              type="button">
+              FEATURES
+            </button>
+            <ul class="dropdown-menu p-3 " aria-labelledby="featuresDropdown" 
+                style="min-width: 800px; top: 90%; left: 50%; transform: translateX(-21%);">
+              <div class="row">
+          
+                <div class="col-md-3">
+                  <h6 class="fw-bold text-dark">Listing pages</h6>
+                   <hr>
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Category Page 1</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="category2.html">Category Page 2</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Category Page 3</a></li>
+                  </ul>
+                </div>
+          
+                <div class="col-md-3 border-start ps-4 border-secondary">
+                  <h6 class="fw-bold text-dark">Product pages</h6>
+                  <hr>
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Product Page 1</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="product2.html">Product Page 2</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Product Page 3</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Product Page 4</a></li>
+                  </ul>
+                </div>
+          
+                <div class="col-md-3 border-start ps-4 border-secondary">
+                  <h6 class="fw-bold text-dark">Shopping pages</h6>
+                  <hr>
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="shopping cart.html">Shopping Cart Page</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="check out.html">Checkout Page</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="./Compare Page.html">Compare Page</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="Wishlist Page.html">Wishlist Page</a></li>
+                  </ul>
+                </div>
+          
+                <div class="col-md-3 border-start ps-4 border-secondary">
+                  <h6 class="fw-bold text-dark">My Account pages</h6>
+                  <hr>
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="loginpage.html">Login Page</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="Register Page.html">Register Page</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="myaccount.html">My Account</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="orderhistory.html">Order History</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="orderinformaition.html">Order Information</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="Product-Returns.html">Product Returns</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="gift -voucher.html">Gift Voucher</a></li>
+                  </ul>
+                </div>
+          
+              </div>
+            </ul>
+          </li>
+  
+          
+          <li class="nav-item dropdown position-relative">
+           <a href="#"><div style="position: absolute; left: 15px;top: -0.4rem; " class="img-fluid "><img src="./ALL-images/img(home)/hot-icon(1).png" alt="hot-icon"></div></a>
+            <button class="btn mt-2 fw-bold text-dark border-0 dropdown-toggle transition-hover link-warning"
+              data-bs-auto-close="false" id="pagesDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+              type="button">
+              PAGES
+            </button>
+            <ul class="dropdown-menu p-3 carousel-item" aria-labelledby="pagesDropdown" 
+                style="min-width: 500px; top: 90%; left: 50%; transform: translateX(-50%);">
+              <div class="row">
+          
+                <div class="col-md-6">
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="FAQ.html">FAQ</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="typoghraphy.html">Typography</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="site-map.html">Site Map</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="contact-us.html">Contact us</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="./Banner Effect.html">Banner Effect</a></li>
+                  </ul>
+                </div>
+          
+                <div class="col-md-6 border-start ps-4 border-secondary">
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">About us 1</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="aboutus2.html">About us 2</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">About us 3</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">About us 4</a></li>
+                  </ul>
+                </div>
+          
+              </div>
+            </ul>
+          </li>
+          
+
+            <li class="nav-item dropdown position-relative d-flex justify-content-center">
+              <a href="#"><div style="position: absolute; left: 50px;top: -0.4rem; " class="img-fluid "><img src="./ALL-images/img(home)/new-icon(1).png" alt="hot-icon"></div></a>
+              <button class="btn mt-2 fw-bold text-dark border-0 dropdown-toggle link-warning"
+                data-bs-auto-close="false" id="categoriesDropdown" data-bs-toggle="dropdown" aria-expanded="false" type="button">
+                CATEGORIES
+              </button>
+              <ul class="dropdown-menu border-0 shadow p-4  dropdown-menu-1" aria-labelledby="categoriesDropdown"
+                  style="min-width: 1000px; top: 90%; left: 50%; transform: translateX(-50%);">
+                
+                <div class="row">
+            
+                  <!-- Automotive -->
+                  <div class="col-md-3 px-3">
+                    <img src="./ALL-images/img(home)/img1(Navbar).jpg" class="img-fluid mb-2 rounded" alt="Automotive">
+                    <h6 class="fw-bold text-uppercase text-dark mb-2">Automotive</h6>
+                    <ul class="list-unstyled small">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Car Alarms and Security</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Car Audio & Speakers</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Gadgets & Auto Parts</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">More Car Accessories</a></li>
+                    </ul>
+                  </div>
+            
+                  <!-- Electronics -->
+                  <div class="col-md-3 px-3 border-start">
+                    <img src="./ALL-images/img(home)/img2(Navbar).jpg" class="img-fluid mb-2 rounded" alt="Electronics">
+                    <h6 class="fw-bold text-uppercase text-dark mb-2">Electronics</h6>
+                    <ul class="list-unstyled small">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Batteries & Chargers</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Headphones, Headsets</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Home Audio</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Mp3 Players & Accessories</a></li>
+                    </ul>
+                  </div>
+            
+                  <!-- Jewelry & Watches -->
+                  <div class="col-md-3 px-3 border-start">
+                    <img src="./ALL-images/img(home)/img3(Navbar).jpg" class="img-fluid mb-2 rounded" alt="Jewelry">
+                    <h6 class="fw-bold text-uppercase text-dark mb-2">Jewelry & Watches</h6>
+                    <ul class="list-unstyled small">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Earrings</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Wedding Rings</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Men Watches</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Women Watches</a></li>
+                    </ul>
+                  </div>
+            
+                  <!-- Bags, Holiday Supplies -->
+                  <div class="col-md-3 px-3 border-start">
+                    <img src="./ALL-images/img(home)/img4(Navbar).jpg" class="img-fluid mb-2 rounded" alt="Bags">
+                    <h6 class="fw-bold text-uppercase text-dark mb-2">Bags, Holiday Supplies</h6>
+                    <ul class="list-unstyled small">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Gift & Lifestyle Gadgets</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Gift for Man</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Gift for Woman</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Lighter & Cigar Supplies</a></li>
+                    </ul>
+                  </div>
+            
+                </div>
+              </ul>
+            </li>
+            
+  
+
+            
+            
+            
+     
+          <!-- FEATURES (Dropdown ضخم) -->
+          <li class="nav-item dropdown position-relative ">
+            <button class="btn mt-2 fw-bold text-dark border-0 dropdown-toggle transition-hover link-warning"
+              data-bs-auto-close="false" id="featuressorDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+              type="button">
+              Accessories
+            </button>
+            <ul class=" dropdown-menu p-3 carousel-item dropdown-menu-2" aria-labelledby="featuresDropdown" 
+                style="min-width: 800px; top: 90%; left: -150%; transform: translateX(-21%);">
+              <div class="row">
+          
+                <div class="col-md-3">
+                  <h6 class="fw-bold text-dark">Automotive</h6>
+                   <hr>
+                  <ul class="list-unstyled small lh-lg">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Car Alarms and Security</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Car Audio & Speakers</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Gadgets & Auto Parts</a></li>
+                  </ul>
+            
+                  <div class="pt-4 border-secondary">
+                    <h6 class="fw-bold text-dark">Smartphone & Tablets</h6>
+                    <hr>
+                    <ul class="list-unstyled small lh-lg">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Accessories for i Pad</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Apparel</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Accessories for iPhone</a></li>
+                    </ul>
+                  </div>
+                </div>
+              
+                <div class="col-md-3 border-start ps-4 border-secondary">
+                  <h6 class="fw-bold text-dark"> Sports & Outdoors</h6>
+                  <hr>
+                  <ul class="list-unstyled small lh-sm">
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Camping & Hiking</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Apparel</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Cameras & Photo</a></li>
+                    <li><a class="text-decoration-none text-secondary link-warning" href="#">Cables & Connectors</a></li>
+                  </ul>
+                  <div class="border-secondary mt-4">
+                    <h6 class="fw-bold text-dark">Electronics</h6>
+                    <hr>
+                    <ul class="list-unstyled small lh-lg">
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Battereries & Chargers</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Bath & Body</a></li>
+                      <li><a class="text-decoration-none text-secondary link-warning" href="#">Outdoor & Traveling</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <h6 class="fw-bold text-dark">Automotive</h6>
+                   <hr>
+                   <div class="d-flex align-items-start ">
+                    <img style="width: 80px;height: 80px;" src="./ALL-images/img(home)/35(Hero Banner).jpg" class="img-fluid" alt="Filet Mign">
+                    <div>
+                      <h6 >Filet Mign</h6>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <h5 class="text-danger">$88.00</h5>
+                    </div>
+                  </div>
+                  <br>
+                  <div class="d-flex align-items-start ">
+                    <img style="width: 80px;height: 80px;" src="./ALL-images/img(home)/36(Navbar).jpg" class="img-fluid" alt="Filet Mign">
+                    <div>
+                      <h6>Dail Lulpa</h6>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-outline-dark"></i>
+                      <h5 class="text-danger">$78.00</h5>
+                    </div>
+                  </div>
+                  <br>
+                  <div class="d-flex align-items-start ">
+                    <img style="width: 80px;height: 80px;" src="./ALL-images/img(home)/141(Hero Banner).jpg" class="img-fluid" alt="Filet Mign">
+                    <div>
+                      <h6 >Canon EOS 5D</h6>
+                      <i class="bi bi-star-fill text-dark"></i>
+                      <i class="bi bi-star-fill text-dark"></i>
+                      <i class="bi bi-star-fill text-dark"></i>
+                      <i class="bi bi-star-fill text-dark"></i>
+                      <i class="bi bi-star-fill text-dark"></i>
+                      <h5 class="text-danger">$60.00</h5>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ul>
+            
+          </li>
+
+
+
+
+
+
+
+          <li class="nav-item">
+            <a class="nav-link text-dark link-warning mt-1" href="./Blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark link-warning mt-2 text-bg-danger pt-1 rounded-pill " href="index.html"><span>Buy</span>Theme!</a>
+          </li>
+  
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="container">
+    <div class="row">
+      <!-- Sidebar -->
+      <div style="background-color: rgb(40, 40, 40); min-height: 0vh;" class="col-md-3 text-white p-0">
+        <!-- Header (Categories Button) -->
+        <div class="d-flex align-items-center justify-content-between bg-danger text-white px-3 py-2">
+          <div class="d-flex align-items-center">
+            <button class="btn btn-light btn-sm text-danger fw-bold me-2" type="button">
+              <i class="bi bi-list"></i>
+            </button>
+            <span class="fw-bold text-uppercase fs-6">Categories</span>
+          </div>
+          <i class="bi bi-chevron-down"></i>
+        </div>
+  
+        <!-- Static Sidebar -->
+        <div class="d-lg-block d-sm-none" id="sidebarMenu">
+          <div class="px-3">
+            <ul style="font-size: 12px;" class="nav  flex-column gap-2 text-white mt-2">
+              <li class="nav-item py-2 sidebar-link dropdown-hover position-relative">
+                Automotive & Motorcycle <i class="bi bi-chevron-right submenu-arrow"></i>
+              
+                <div style="height: 26rem;" class="mega-menu bg-white text-dark p-4 py-2 shadow">
+                  <div class="row">
+                    <div class="col-md-3">
+                      <h6 class="fw-bold fs-5  text-uppercase">Automotive</h6>
+                      <ul style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class=" red-hover">Car Alarms and Security</li>
+                        <li class=" red-hover">Car Audio & Speakers</li>
+                        <li class=" red-hover">Gadgets & Auto Parts</li>
+                        <li class=" red-hover">More Car Accessories</li>
+                      </ul>
+                    
+                    <br><br><br>
+                      <h6 class="fw-bold fs-5 text-uppercase">Electronics</h6>
+                      <ul  style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li  class="red-hover" >Angene mafin</li>
+                        <li  class="red-hover" >Egante mangetes</li>
+                        <li  class="red-hover" >Gante extensg</li>
+                        <li  class="red-hover" >Guntes magesg</li>
+                      </ul>
+                    </div>
+                    <diV class="col-md-3 ms-5">
+                      <h6 class="fw-bold fs-5 text-uppercase">Computer</h6>
+                      <ul  style="line-height: 2rem; font-size: 14px;" class="list-unstyled small">
+                        <li  class="red-hover" >Camping & Hiking</li>
+                        <li  class="red-hover" >Cusen mariot</li>
+                        <li  class="red-hover" >Denta magela</li>
+                        <li  class="red-hover" >Engite nanet</li>
+                      </ul>
+                    <br><br><br>
+                      <h6 class="fw-bold fs-5 text-uppercase">Mobile & Tablet</h6>
+                      <ul style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class="red-hover" >Hanet magente</li>
+                        <li class="red-hover" >Knage unget</li>
+                        <li class="red-hover" >Latenge mange</li>
+                        <li class="red-hover" >Punge nenune</li>
+                      </ul>
+                    </diV>
+
+                    <div class="col-md-3">
+                      <a href="#"><img style="position: absolute;bottom:1%;  right:2%; width: 300px;" src="./ALL-images/img(home)/img-static-megamenu-h(Category Sidebar).png" class="img-fluid" alt="img stativ"></a>
+                    </div>
+
+
+                  </div>
+                </div>
+              </li>
+              
+
+              <li class="nav-item py-2 sidebar-link">Electronic</li>
+
+
+              <li class="nav-item py-2 sidebar-link dropdown-hover">
+                Sports & Outdoors <i class="bi bi-chevron-right submenu-arrow"></i>
+                <div style="height: 30rem;" class="mega-menu-1 bg-white text-dark p-4 py-2 shadow">
+                  <div class="row">
+                    <div class="col-md-3">
+                      <h6 style="font-size: 16px;white-space: nowrap;display: inline-block;"class="fw-bold text-uppercase">Mobile Accessories</h6>
+                      <ul style="line-height: rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class=" red-hover">Gadgets & Auto Parts</li>
+                        <li class=" red-hover">Bath & Body</li>
+                        <li class=" red-hover">Bags, Holiday Supplies</li>
+                      </ul>
+                    <br>
+                      <h6 style="font-size: 16px;white-space: nowrap;display: inline-block;"  class="fw-bold  text-uppercase">Battereries & Chargers</h6>
+                      <ul  style="line-height:rem; font-size: 14px;"  class="list-unstyled small">
+                        <li  class="red-hover" >Outdoor & Traveling</li>
+                        <li  class="red-hover" >Flashlights & Lamps</li>
+                        <li  class="red-hover" >Fragrances</li>
+                      </ul>
+                      <br>
+                      <h6 style="font-size: 16px;white-space: nowrap;display: inline-block;" class="fw-bold text-uppercase">Fishing</h6>
+                      <ul style="line-height: rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class=" red-hover">FPV System & Parts</li>
+                        <li class=" red-hover">Electronics</li>
+                        <li class=" red-hover">Earings</li>
+                        <li class=" red-hover">More Car Accessories</li>
+
+                      </ul>
+                      <div class="col-md-3">
+                        <a href="#"><img style="position: absolute;bottom:0.0%;  right:0.0%; width: 300px;height: 480px;" src="./ALL-images/img(home)/menu_bg2(Category Sidebar).jpg" class="img-fluid" alt="img stativ"></a>
+                      </div>
+                    </div>
+                  
+              </li>
+  
+              <li class="nav-item py-2 sidebar-link dropdown-hover">
+                Health & Beauty <i class="bi bi-chevron-right submenu-arrow"></i>
+                <div style="height: 26rem;" class="mega-menu bg-white text-dark p-4 py-2 shadow">
+                  <div class="row">
+                    <div class="col-md-3 ms-4">
+                      <h6 class="fw-bold fs-5  text-uppercase">Automotive</h6>
+                      <ul style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class=" red-hover">Car Alarms and Security</li>
+                        <li class=" red-hover">Car Audio & Speakers</li>
+                        <li class=" red-hover">Gadgets & Auto Parts</li>
+                        <li class=" red-hover">More Car Accessories</li>
+                      </ul>
+                    
+                    <br><br><br>
+                      <h6 class="fw-bold fs-5 text-uppercase">Electronics</h6>
+                      <ul  style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li  class="red-hover" >Angene mafin</li>
+                        <li  class="red-hover" >Egante mangetes</li>
+                        <li  class="red-hover" >Gante extensg</li>
+                        <li  class="red-hover" >Guntes magesg</li>
+                      </ul>
+                    </div>
+                    <diV style="margin-left: 80px;" class="col-md-3 ">
+                      <h6 class="fw-bold fs-5 text-uppercase">Computer</h6>
+                      <ul  style="line-height: 2rem; font-size: 14px;" class="list-unstyled small">
+                        <li  class="red-hover" >Camping & Hiking</li>
+                        <li  class="red-hover" >Cusen mariot</li>
+                        <li  class="red-hover" >Denta magela</li>
+                        <li  class="red-hover" >Engite nanet</li>
+                      </ul>
+                    <br><br><br>
+                      <h6 class="fw-bold fs-5 text-uppercase">Mobile & Tablet</h6>
+                      <ul style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class="red-hover" >Hanet magente</li>
+                        <li class="red-hover" >Knage unget</li>
+                        <li class="red-hover" >Latenge mange</li>
+                        <li class="red-hover" >Punge nenune</li>
+                      </ul>
+                    </diV>
+                    <diV style="margin-left: 6rem;"  class="col-md-3">
+                      <h6 class="fw-bold fs-5 text-uppercase">Computer</h6>
+                      <ul  style="line-height: 2rem; font-size: 14px;" class="list-unstyled small">
+                        <li  class="red-hover" >Camping & Hiking</li>
+                        <li  class="red-hover" >Cusen mariot</li>
+                        <li  class="red-hover" >Denta magela</li>
+                        <li  class="red-hover" >Engite nanet</li>
+                      </ul>
+                    <br><br><br>
+                      <h6 class="fw-bold fs-5 text-uppercase">Mobile & Tablet</h6>
+                      <ul style="line-height: 2rem; font-size: 14px;"  class="list-unstyled small">
+                        <li class="red-hover" >Hanet magente</li>
+                        <li class="red-hover" >Knage unget</li>
+                        <li class="red-hover" >Latenge mange</li>
+                        <li class="red-hover" >Punge nenune</li>
+                      </ul>
+                    </diV>
+              </li>
+  
+              <li class="nav-item py-2 sidebar-link dropdown-hover">
+                Health & Beauty <i class="bi bi-chevron-right submenu-arrow"></i>
+                <div style="height: 13.5rem;" class="mega-menu-2 bg-white text-secondary p-4 py-2 shadow">
+                  <div class="row">
+                    <div class="col-md-3 ">
+                      <ul style="white-space: nowrap;display: inline-block;line-height: 10px; font-size: 15px;"  class="list-unstyled small">
+                        <li class="red-hover dropdown">
+                            Headphones, Headsets
+                            <i class="bi bi-chevron-right ms-2"></i> 
+                        </li>
+                        </li>   
+                        <hr>
+                        <li class="red-hover">Home Audio</li>
+                        <hr>
+                        <li class="red-hover">Health & Beauty
+                          <i class="bi bi-chevron-right ms-2"></i> 
+
+                        </li>
+                        <hr>
+                        <li class="red-hover">Helicopters & Parts</li>
+                        <hr>
+                        <li class="red-hover">Car Audio & Speakers
+                          <i class="bi bi-chevron-right ms-2"></i> 
+
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+  
+              <li class="nav-item py-2 sidebar-link">Flashlights & Lamps</li>
+              <li class="nav-item py-2 sidebar-link">Camera & Photo</li>
+              <li class="nav-item py-2 sidebar-link">Smartphone & Tablets</li>
+              <li class="nav-item py-2 sidebar-link">Outdoor & Traveling Supplies</li>
+              <li class="nav-item py-2 sidebar-link">Toys & Hobbies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+ 
+
+    <!-- Main Content -->
+    <div class="col-md-9">
+      <!-- Search Bar + Login/Cart -->
+      <div class="bg-dark text-white px-2  py-1 d-flex flex-column flex-lg-row justify-content-between align-items-start align-items-lg-center gap-3">
+        <!-- Search Form -->
+        <form class="d-flex w-100">
+          <div class="input-group w-100">
+            <select class="form-select" style="max-width: 150px;">
+              <option selected>All Category</option>
+              <option>Category 1</option>
+              <option>Category 2</option>
+            </select>
+            <input type="text" class="form-control"  placeholder="Search🤔❓">
+            <button class="btn btn-outline-danger" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+
+        <!-- Login & Cart -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="text-white text-decoration-none d-flex align-items-center _blank">
+            <i class="bi bi-person-fill me-1"></i> LOGIN
+          </a>
+
+           <!-- My Cart Dropdown using Bootstrap -->
+<div class="dropdown">
+  <a class="text-white text-decoration-none d-flex align-items-center dropdown-toggle" href="#" role="button" id="cartDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+    <i class="bi bi-cart-fill me-1"></i> CART
+  </a>
+
+  <div class="dropdown-menu dropdown-menu-end p-3 shadow" aria-labelledby="cartDropdown" style="min-width: 320px;">
+    
+    <!-- Item -->
+    <div class="d-flex justify-content-between align-items-start mb-2 border-bottom pb-2">
+      <div>
+        <div><strong>ITEM NAME</strong></div>
+        <div class="small">x1</div>
+      </div>
+      <div class="text-end">
+        <div>$PRICE</div>
+        <button class="btn btn-sm btn-link text-danger p-0">&times;</button>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="border-top pt-2">
+      <div class="d-flex justify-content-between"><span>SUB-TOTAL:</span> <strong>$000.00</strong></div>
+      <div class="d-flex justify-content-between"><span>TAX:</span> <strong>$00.00</strong></div>
+      <div class="d-flex justify-content-between"><span>VAT:</span> <strong>$00.00</strong></div>
+      <div class="d-flex justify-content-between border-top pt-2 mt-2"><span>TOTAL:</span> <strong>$000.00</strong></div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="mt-3 d-flex justify-content-between">
+      <a href="#" class="btn btn-outline-dark btn-sm">VIEW CART</a>
+      <a href="#" class="btn btn-dark btn-sm">CHECKOUT</a>
+    </div>
+  </div>
+</div>
+
+          </a>
+        </div>
+      </div>
+
+      <!-- Carousel -->
+      <div id="mainCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner rounded">
+          <!-- Slide 1 -->
+          <div class="carousel-item active position-relative">
+            <img src="./ALL-images/img(home)/camira-1(Marketing Blocks).jpg" class="d-block w-100" alt="Girl with Camera">
+             <div class="d-sm-none d-lg-block">
+            <img src="./ALL-images/img(home)/camira-2(Marketing Blocks).png" class="position-absolute animated-caption-1" alt="Camera" style="top: 10%; right: 15%; width: 250px; z-index: 2;">
+            <div class="carousel-caption text-end mb-4">
+              <h2 style="font-size: 3rem;" class="fw-bold animated-caption-2">Nikon D7100</h2>
+              <p style="font-size: 13px;" class="animated-caption-3">Ultimate image quality. Create without limitation</p>
+            </div>
+          </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item position-relative">
+            <img src="./ALL-images/img(home)/nature-3(Marketing Blocks).jpg" class="d-block w-100" alt="Nature">
+            <div class="d-sm-none d-lg-block">
+            <img src="./ALL-images/img(home)/tablet-4(Marketing Blocks).png" class="position-absolute animated-caption-1" alt="Tablet" style="top: 12.5%; left: 3.5%; width: 400px; z-index: 2;">
+            <div style="left: 500px; line-height: 40px; margin-bottom: 5rem;" class="carousel-caption">
+              <p style="position: absolute; top: -8rem; left:-1rem; font-size: 1.2rem;" class="animated-caption-1 text-dark fw-bold ">OUR NEW RANGE OF</p>
+              <p style="position: absolute; top: -5rem; left: -4rem; letter-spacing: 4px; font-size: 4.6rem;" class="fw-bold animated-caption-2 text-danger">TABLET</p>
+              <p style="position: absolute; top: -2.5rem; left: -1rem; font-size: 1.2rem;" class="animated-caption-3 text-dark mt-3">FOR LESS THAN $99.00</p>
+            </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item position-relative">
+            <img src="./ALL-images/img(home)/background-5(Marketing Blocks).jpg" class="d-block w-100" alt="Background">
+            <div class="d-sm-none d-lg-block">
+            <img src="./ALL-images/img(home)/pc-6(Marketing Blocks).png" class="position-absolute animated-caption-1" alt="PC" style="top: 16%; right: 3.5%; width: 400px; z-index: 2;">
+            <div style="left: 500px; line-height: 40px; margin-bottom: 5rem;" class="carousel-caption">
+              <p style="position: absolute; top: -7rem; left: -25rem; font-size: 1.4rem;" class="animated-caption-1 text-white fw-bold ">OUR NEW RANGE OF</p>
+              <p style="position: absolute; top: -4rem; left: -26rem; letter-spacing: 4px; font-size: 4.9rem;" class="fw-bold animated-caption-2 text-danger">IMACS</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button style="z-index: 8888;" class="carousel-control-prev w-0" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon text-bg-dark"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button style="z-index: 8888;" class="carousel-control-next w-0" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon text-bg-dark"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+ </div>
+  
+  <div class="container my-5">
+    <div style="margin-left:-35px;" class="row g-3">
+      <!-- Card 1 -->
+      <div class="col-6 col-md-3">
+        <div class="promo-card text-white d-flex flex-column justify-content-between rounded">
+          <div class="d-flex justify-content-between align-items-end mt-3">
+            <img src="./ALL-images/img(home)/m1(Marketing Blocks).jpg" alt="Laptop">
+          </div>
+        </div>
+      </div>
+  
+      <!-- Card 2 -->
+      <div class="col-6 col-md-3">
+        <div class="promo-card text-white d-flex flex-column justify-content-between rounded">
+          <div class="d-flex justify-content-between align-items-end mt-3">
+            <img src="./ALL-images/img(home)/m2(Marketing Blocks).jpg" alt="Camera">
+          </div>
+        </div>
+      </div>
+  
+      <!-- Card 3 -->
+      <div class="col-6 col-md-3">
+        <div class="promo-card text-white d-flex flex-column justify-content-between rounded">
+          <div class="d-flex justify-content-between align-items-end mt-3">
+            <img src="./ALL-images/img(home)/m3(Marketing Blocks).jpg" alt="Sony">
+          </div>
+        </div>
+      </div>
+  
+      <!-- Card 4 -->
+      <div class="col-6 col-md-3">
+        <div class="promo-card text-white d-flex flex-column justify-content-between rounded">
+          <div class="d-flex justify-content-between align-items-end mt-3">
+            <img src="./ALL-images/img(home)/m4(Marketing Blocks).jpg" alt="Appliances">
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  
+
+
+
+
+
+
+<div class="container mt-5">
+  <div class="hot-deals-container">
+    <div class="hot-deals-label ps-4 pe-5">HOT DEALS </div>
+  </div>
+</div>
+
+<div class="container my-2">
+  <div class="row">
+    
+    <!-- القسم الأيسر: الكاروسيل -->
+    <div class="col-md-9">
+
+      <!-- الكاروسيل كامل -->
+      <div id="hotDealsCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- الشريحة الأولى -->
+          <div class="carousel-item active">
+            <div class="row">
+              <!-- المنتج 1 -->
+              <div class="col-md-3 ">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"></a><img src="./ALL-images/img(home)/e11(Hot  Deals).jpg" class="img-fluid my-2 ">
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ☆ ☆</div>
+                  <p>Elivers chukalen..</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 2 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <span class="badge bg-primary">NEW</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/5(Hot  Deals).png" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ★ ☆</div>
+                  <p>Sende cuisei in..</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 3 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/e14(Hot  Deals).jpg" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ☆ ☆</div>
+                  <p>Juren tima chuk..</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 4 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/14(Hot  Deals).jpg" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ☆ ☆ ☆</div>
+                  <p>Caras tima chuk..</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- الشريحة الثانية -->
+          <div class="carousel-item">
+            <div class="row">
+              <!-- المنتج 5 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/e4_2(Hot  Deals).jpg" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ☆ ☆</div>
+                  <p>Product 5</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 6 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/e2( Products Section).jpg" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ★ ☆</div>
+                  <p>Product 6</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 7 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/e12(Hot  Deals).jpg" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ★ ★</div>
+                  <p>Product 7</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+
+              <!-- المنتج 8 -->
+              <div class="col-md-3">
+                <div class="border p-2 text-center">
+                  <span class="badge bg-warning text-dark">SALE</span>
+                  <a href="index.html"><img src="./ALL-images/img(home)/1(Hot  Deals).png" class="img-fluid my-2"></a>
+                  <div class="d-flex justify-content-center gap-2">
+                    <div><small class="bg-secondary text-white px-2">00<br><small>DAY</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>HOUR</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>MIN</small></small></div>
+                    <div><small class="bg-secondary text-white px-2">00<br><small>SEC</small></small></div>
+                  </div>
+                  <div class="text-warning mt-2">★ ★ ★ ★ ☆</div>
+                  <p>Product 8</p>
+                  <p class="text-danger fw-bold mb-0">$82.40 
+                    <small class="text-muted text-decoration-line-through">$122.00</small>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- أزرار التنقل الخاصة بالكاروسيل -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#hotDealsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#hotDealsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- القسم الأيمن: BEST SELLERS -->
+    <div class="col-md-3">
+
+      <div class="bg-light border p-2 my-2">
+        <div class="d-flex align-items-center gap-2">
+          <a href="index.html"><img src="./ALL-images/img(home)/1(Hot  Deals).png" class="img-fluid" style="width: 60px; height: auto;"></a>
+          <div>
+            <div class="text-warning">★ ★ ★ ★ ☆</div>
+            <p class="mb-1 fw-bold">Strawberry Chuk</p>
+            <p class="mb-1 text-danger">$26.00</p>
+          </div>
+        </div>
+        <hr class="mt-2 mb-0">
+      </div>
+    
+      <div class="bg-light border p-2 my-2">
+        <div class="d-flex align-items-center gap-2">
+          <a href="index.html"><img src="./ALL-images/img(home)/e11(Hot  Deals).jpg" class="img-fluid" style="width: 60px; height: auto;"></a>
+          <div>
+            <div class="text-warning">★ ★ ★ ☆ ☆</div>
+            <p class="mb-1 fw-bold">Blueberry Chuk</p>
+            <p class="mb-1 text-danger">$26.00</p>
+          </div>
+        </div>
+        <hr class="mt-2 mb-0">
+      </div>
+    
+      <div class="bg-light border p-2 my-2">
+        <div class="d-flex align-items-center gap-2">
+          <a href="index.html"><img src="./ALL-images/img(home)/e13(Hot  Deals).jpg" class="img-fluid" style="width: 60px; height: auto;"></a>
+          <div>
+            <div class="text-warning">★ ★ ☆ ☆ ☆</div>
+            <p class="mb-1 fw-bold">Blackberry Chuk</p>
+            <p class="mb-1 text-danger">$26.00</p>
+          </div>
+        </div>
+        <hr class="mt-2 mb-0">
+      </div>
+    
+    </div>
+    
+
+  </div>
+</div>
+
+
+
+    <!-- menu1 ----------------------------------------------------------------------------------->
+
+  <div class="container my-4">
+    <!-- Header Section -->
+    <div class="row">
+      <div class="container mb-2 position-relative">
+        <div class="hot-deals-container-1">
+          <div class="hot-deals-label-1 ps-5 pe-5"><i style="position: absolute; right:10rem;bottom:5px;" class="bi bi-snow text-bg-secondary rounded-circle pt-0 pb-0 p-1 text-white"></i>ElECTRONICS</div>
+       
+      <div style="position: absolute; left: 17rem; bottom: 0.3rem;"  class="col-lg-9  d-flex justify-content-end align-items-center">
+        <div class="text-end">
+          <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sale</a>
+          <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sort Order</a>
+          <a href="#" class="text-dark text-decoration-none px-2 red-hover">Rating</a>
+          <a href="#" class="text-dark text-decoration-none px-2 red-hover">Quantity</a>
+          <a href="#" class="text-danger text-decoration-none px-2 fw-bold red-hover">Price</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Top Banner and Featured Product -->
+    <div class="row ">
+      <div class="col-lg-3 order-1 order-lg-1">
+        <div class="text-white ">
+          <a href="#"><img style="width: 180px;height: 290px;" src="./ALL-images/img(home)/s22( Products Section).jpg" alt="banner"></a>
+        </div>
+        <div class="border mb-5 ps-2">
+          <h6 style="position: absolute; left: 115px; padding:18px ;" class="fw-bold text-dark py-1 text-bg-light">HOT CATEGORIES</h6>
+          <ul style="margin-top: 5px;padding:45px; " class="list-unstyled large ps-1 ">
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Theid cupensg</li></a>
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Punge nenune</li></a>
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Denta magela</li></a>
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Kinage unget</li></a>
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Verture agoent</li></a>
+            <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Quinge genga</li></a>
+          </ul>
+        </div>
+      </div>
+      <!-- Row for 5 Product Cards -->
+<div style="margin-top: 291px; margin-left: 245px;" class="d-flex gap-0 flex-wrap position-absolute">
+  <!-- Product Card x1 -->
+  <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+    <div>
+      <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+        <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+        <a href="#"><img src="./ALL-images/img(home)/b1( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+        <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+        </div>
+      </div>
+      <div style="position: absolute; top: 11rem;" class="card-body text-start">
+        <div class="text-warning">
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+        </div>
+        <a href="#" style="text-decoration: none;">
+          <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+        </a>
+        <div>
+          <span class="text-danger fw-bold me-2">$155.00</span>
+          <span class="text-muted text-decoration-line-through">$180.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Card x2 -->
+  <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+    <div>
+      <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+        <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+        <a href="#"><img src="./ALL-images/img(home)/b3( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+        <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+        </div>
+      </div>
+      <div style="position: absolute; top: 11rem;" class="card-body text-start">
+        <div class="text-warning">
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+        </div>
+        <a href="#" style="text-decoration: none;">
+          <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+        </a>
+        <div>
+          <span class="text-danger fw-bold me-2">$155.00</span>
+          <span class="text-muted text-decoration-line-through">$180.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product Card x3 -->
+  <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+    <div>
+      <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+        <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+        <a href="#"><img src="./ALL-images/img(home)/b6( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+        <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+        </div>
+      </div>
+      <div style="position: absolute; top: 11rem;" class="card-body text-start">
+        <div class="text-warning">
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+        </div>
+        <a href="#" style="text-decoration: none;">
+          <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+        </a>
+        <div>
+          <span class="text-danger fw-bold me-2">$155.00</span>
+          <span class="text-muted text-decoration-line-through">$180.00</span>
+        </div>
+      </div>
+    </div>   
+  </div>
+  <!-- Product Card x4 -->
+  <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+    <div>
+      <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+        <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+        <a href="#"><img src="./ALL-images/img(home)/b14( Products Section).jpg " class="card-img-top img-fluid w-100" alt="Product" /></a>
+        <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+          <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+        </div>
+      </div>
+      <div style="position: absolute; top: 11rem;" class="card-body text-start">
+        <div class="text-warning">
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+          <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+        </div>
+        <a href="#" style="text-decoration: none;">
+          <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+        </a>
+        <div>
+          <span class="text-danger fw-bold me-2">$155.00</span>
+          <span class="text-muted text-decoration-line-through">$180.00</span>
+        </div>
+      </div>
+    </div>    
+  </div>
+
+</div>
+
+
+      <div style="position: absolute;left: 21.0%;" class=" col-lg-6 order-3 order-lg-2 h-100 w-75">
+        <a href="#"><img style="width:722px;height: 290.5px;" src="./ALL-images/img(home)/t22( Products Section).jpg" class="img-fluid d-lg-block d-sm-none" alt="Banner"></a>
+      </div>
+      <div class="col-lg-3 order-2 order-lg-3">
+        <!-- Featured Product Card -->
+        <div style="position: absolute; left: 236.0%; width: 218px; height: 291px;" class="card border-1   position-relative overflow-hidden">
+          <div>
+            <div style="margin-top: 1rem;font-size: 20px;" class="position-relative d-inline-block" style="width: 200px;">
+              <!-- شارة SALE -->
+              <span class="badge bg-warning text-white position-absolute  translate-middle-y rotate-sale">
+                SALE
+              </span>
+            <a href="#"><img src="./ALL-images/img(home)/b9( Products Section).jpg" class=" card-img-top img-fluid w-100" alt="Product" /></a>
+            <div class=" position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show ">
+              <button class="btn btn-secondary px-2 py-1 shadow-lg "><i class="bi bi-heart"></i></button>
+              <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+              <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+              <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+            </div>
+          </div>
+          <div style="position: absolute; top:11rem;" class="card-body text-start ">
+            <div class="text-warning">
+              <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+              <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+              <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+              <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+              <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+            </div>
+            <a href="#" style="text-decoration: none;"><p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p></a>
+            <div>
+              <span class="text-danger fw-bold me-2">$155.00</span>
+              <span class="text-muted text-decoration-line-through">$180.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+        </div>
+<div class="mt-0">
+  <img style="width: 70rem;" src="./ALL-images/img(home)/m5( Products Section).jpg" class="promo-card" alt="banner end">
+</div>
+    </div>
+      <!-- end menu1 ----------------------------------------------------------------------------------->
+
+
+
+
+
+    <!-- menu2 ----------------------------------------------------------------------------------->
+    <div class="container my-4">
+      <!-- Header Section -->
+      <div class="row">
+        <div class="container mb-2 position-relative">
+          <div class="hot-deals-container-2">
+            <div class="hot-deals-label-2 ps-5 pe-5"><i style=" position: absolute;    right:12rem; bottom:5px;" class="bi bi-phone text-danger rounded-circle pt-0 pb-0 p-0 text-white"></i>MOBILE&TABLET</div>
+        <div style="position: absolute; left: 17rem; bottom: 0.3rem;"  class="col-lg-9  d-flex justify-content-end align-items-center">
+          <div class="text-end">
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sale</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sort Order</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Rating</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Quantity</a>
+            <a href="#" class="text-danger text-decoration-none px-2 fw-bold red-hover">Price</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+      <!-- Top Banner and Featured Product -->
+      <div class="row ">
+        <div class="col-lg-3 order-1 order-lg-1">
+          <div class="text-white ">
+            <a href="#"><img style="width: 180px;height: 290px;" src="./ALL-images/img(home)/s21( Products Section).jpg " alt="banner"></a>
+          </div>
+          <div class="border mb-5 ps-2">
+            <h6 style="position: absolute; left: 115px; padding:18px ;" class="fw-bold text-dark py-1 text-bg-light">HOT CATEGORIES</h6>
+            <ul style="margin-top: 5px;padding:45px; " class="list-unstyled large ps-1 ">
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Theid cupensg</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Punge nenune</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Denta magela</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Kinage unget</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Verture agoent</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Quinge genga</li></a>
+            </ul>
+          </div>
+        </div>
+        <!-- Row for 5 Product Cards -->
+  <div style="margin-top: 291px; margin-left: 245px;" class="d-flex gap-0 flex-wrap position-absolute">
+    <!-- Product Card x1 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/23( Products Section).png" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Product Card x2 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/4( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Product Card x3 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/11( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>   
+    </div>
+    <!-- Product Card x4 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/15( Products Section).png" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>    
+    </div>
+  
+  </div>
+  
+  
+        <div style="position: absolute;left: 21.0%;" class=" col-lg-6 order-3 order-lg-2 h-100 w-75">
+          <a href="#"><img style="width:722px;height: 290.5px;" src="./ALL-images/img(home)/t21( Products Section).jpg" class="img-fluid d-lg-block d-sm-none" alt="Banner"></a>
+        </div>
+        <div class="col-lg-3 order-2 order-lg-3">
+          <!-- Featured Product Card -->
+          <div style="position: absolute; left: 236.0%; width: 218px; height: 291px;" class="card border-1   position-relative overflow-hidden">
+            <div>
+              <div style="margin-top: 1rem;font-size: 20px;" class="position-relative d-inline-block" style="width: 200px;">
+                <!-- شارة SALE -->
+                <span class="badge bg-warning text-white position-absolute  translate-middle-y rotate-sale">
+                  SALE
+                </span>
+              <a href="#"><img src="./ALL-images/img(home)/t3( Products Section).jpg" class=" card-img-top img-fluid w-100" alt="Product" /></a>
+              <div class=" position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show ">
+                <button class="btn btn-secondary px-2 py-1 shadow-lg "><i class="bi bi-heart"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+              </div>
+            </div>
+            <div style="position: absolute; top:11rem;" class="card-body text-start ">
+              <div class="text-warning">
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+              </div>
+              <a href="#" style="text-decoration: none;"><p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p></a>
+              <div>
+                <span class="text-danger fw-bold me-2">$155.00</span>
+                <span class="text-muted text-decoration-line-through">$180.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+          </div>
+  <div class="mt-0">
+    <a href="#"><img class="promo-card " style="width: 70rem;" src="./ALL-images/img(home)/m7( Products Section).jpg" alt="banner end"></a>
+  </div>
+      </div>
+        <!-- end menu2 ----------------------------------------------------------------------------------->
+    
+
+
+
+    <!-- menu3 ----------------------------------------------------------------------------------->
+
+    <div class="container my-4">
+      <!-- Header Section -->
+      <div class="row">
+        <div class="container mb-2 position-relative">
+          <div class="hot-deals-container-1">
+            <div class="hot-deals-label-1 ps-5 pe-5"><i style="position: absolute; right:9rem;bottom:5px;" class="bi bi-snow text-bg-secondary rounded-circle pt-0 pb-0 p-1 text-white"></i>COMPUTER</div>
+         
+        <div style="position: absolute; left: 17rem; bottom: 0.3rem;"  class="col-lg-9  d-flex justify-content-end align-items-center">
+          <div class="text-end">
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sale</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Sort Order</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Rating</a>
+            <a href="#" class="text-dark text-decoration-none px-2 red-hover">Quantity</a>
+            <a href="#" class="text-danger text-decoration-none px-2 fw-bold red-hover">Price</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+      <!-- Top Banner and Featured Product -->
+      <div class="row ">
+        <div class="col-lg-3 order-1 order-lg-1">
+          <div class="text-white ">
+            <a href="#"><img style="width: 180px;height: 290px;" src="./ALL-images/img(home)/s23( Products Section).jpg" alt="banner"></a>
+          </div>
+          <div class="border mb-5 ps-2">
+            <h6 style="position: absolute; left: 115px; padding:18px ;" class="fw-bold text-dark py-1 text-bg-light">HOT CATEGORIES</h6>
+            <ul style="margin-top: 5px;padding:45px; " class="list-unstyled large ps-1 ">
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Theid cupensg</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Punge nenune</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Denta magela</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Kinage unget</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Verture agoent</li></a>
+              <a style="text-decoration: none;" href="#"><li style=" font-size: 15px;line-height: 30px; " class="text-secondary text-dark red-hover fw-bold">&#9656; Quinge genga</li></a>
+            </ul>
+          </div>
+        </div>
+        <!-- Row for 5 Product Cards -->
+  <div style="margin-top: 291px; margin-left: 245px;" class="d-flex gap-0 flex-wrap position-absolute">
+    <!-- Product Card x1 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/F13( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Product Card x2 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/f18( Products Section).jpg" class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Product Card x3 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/e11(Hot  Deals).jpg " class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>   
+    </div>
+    <!-- Product Card x4 -->
+    <div style="width: 218px; height: 291px;" class="card border-1 position-relative overflow-hidden">
+      <div>
+        <div style="margin-top: 1rem; font-size: 20px;" class="position-relative d-inline-block">
+          <span class="badge bg-warning text-white position-absolute rotate-sale">SALE</span>
+          <a href="#"><img src="./ALL-images/img(home)/m16( Products Section).png  " class="card-img-top img-fluid w-100" alt="Product" /></a>
+          <div class="position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show">
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-heart"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+            <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+          </div>
+        </div>
+        <div style="position: absolute; top: 11rem;" class="card-body text-start">
+          <div class="text-warning">
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+            <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+          </div>
+          <a href="#" style="text-decoration: none;">
+            <p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p>
+          </a>
+          <div>
+            <span class="text-danger fw-bold me-2">$155.00</span>
+            <span class="text-muted text-decoration-line-through">$180.00</span>
+          </div>
+        </div>
+      </div>    
+    </div>
+  
+  </div>
+  
+  
+        <div style="position: absolute;left: 21.0%;" class=" col-lg-6 order-3 order-lg-2 h-100 w-75">
+          <a href="#"><img style="width:722px;height: 290.5px;" src="./ALL-images/img(home)/t23( Products Section).jpg" class="img-fluid d-lg-block d-sm-none" alt="Banner"></a>
+        </div>
+        <div class="col-lg-3 order-2 order-lg-3">
+          <!-- Featured Product Card -->
+          <div style="position: absolute; left: 236.0%; width: 218px; height: 291px;" class="card border-1   position-relative overflow-hidden">
+            <div>
+              <div style="margin-top: 1rem;font-size: 20px;" class="position-relative d-inline-block" style="width: 200px;">
+                <!-- شارة SALE -->
+                <span class="badge bg-warning text-white position-absolute  translate-middle-y rotate-sale">
+                  SALE
+                </span>
+              <a href="#"><img src="./ALL-images/img(home)/e13(Hot  Deals).jpg " class=" card-img-top img-fluid w-100" alt="Product" /></a>
+              <div class=" position-absolute top-0 end-0 m-2 mt-0 d-flex flex-column gap-2 product-icons hover-show ">
+                <button class="btn btn-secondary px-2 py-1 shadow-lg "><i class="bi bi-heart"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-arrow-repeat"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-search"></i></button>
+                <button class="btn btn-secondary px-2 py-1 shadow-lg"><i class="bi bi-bag"></i></button>
+              </div>
+            </div>
+            <div style="position: absolute; top:11rem;" class="card-body text-start ">
+              <div class="text-warning">
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-fill"></i></a>
+                <a href="#"><i class="text-warning bi bi-star-half"></i></a>
+              </div>
+              <a href="#" style="text-decoration: none;"><p class="card-title text-dark small mb-1 red-hover">New cuisei inges</p></a>
+              <div>
+                <span class="text-danger fw-bold me-2">$155.00</span>
+                <span class="text-muted text-decoration-line-through">$180.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+          </div>
+
+      </div>
+        <!-- end menu3 ----------------------------------------------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Carousel Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="container my-5">
+    <div class="row g-4">
+  
+      <!-- NEWS UPDATES -->
+      <div class="col-md-4">
+        <h6 class="fw-bold">NEWS UPDATES</h6>
+  
+        <div class="d-flex mb-3">
+          <div class="bg-light text-center p-2 me-2">
+            <div class="fw-bold">28</div>
+            <div class="text-uppercase small">MAR</div>
+          </div>
+          <div>
+            <div class="fw-bold small">Pellentes Tincidunt Suspendis Malesu</div>
+            <div class="text-muted small">Commodo laoreet semper tincidunt lorem Vestibulum nunc at In Curabitur magna…</div>
+          </div>
+        </div>
+  
+        <div class="d-flex">
+          <div class="bg-light text-center p-2 me-2">
+            <div class="fw-bold">01</div>
+            <div class="text-uppercase small">SEP</div>
+          </div>
+          <div>
+            <div class="fw-bold small">Biten Demonst Raverunt Lector Legere</div>
+            <div class="text-muted small">Commodo laoreet semper tincidunt lorem Vestibulum nunc at In Curabitur magna…</div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- BESTSELLERS -->
+      <div class="col-md-4">
+        <h6 class="fw-bold">BESTSELLERS</h6>
+  
+        <div class="d-flex mb-3">
+          <a href="#"><img src="./ALL-images/img(home)/b1(comment).jpg" style="width: 50px; height: 50px; object-fit: cover;" class="me-2" alt="item"></a>
+          <div>
+            <div class="text-warning small">★★★★★</div>
+            <div class="fw-bold small">Fuzan Sumata masen itcute</div>
+            <div><span class="text-danger fw-bold">$88.00</span> <del class="text-muted small">$129.00</del></div>
+          </div>
+        </div>
+  
+        <div class="d-flex">
+          <a href="#"><img src="./ALL-images/img(home)/b2(comment).png" style="width: 50px; height: 50px; object-fit: cover;" class="me-2" alt="item"></a>
+          <div>
+            <div class="text-warning small">★★★★☆</div>
+            <div class="fw-bold small">Duidem gokensie rerum facilis</div>
+            <div><span class="text-danger fw-bold">$123.00</span> <del class="text-muted small">$159.00</del></div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- TESTIMONIAL -->
+      <div class="col-md-4">
+        <h6 class="fw-bold">TESTIMONIAL</h6>
+        <div class="bg-light p-3">
+          <div class="d-flex">
+            <a href="#"><img src="./ALL-images/img(home)/clients_say(comment).png" style="width: 60px; height: 60px; object-fit: cover;"  class="me-2 " alt="user"></a>
+            <p class="small mb-0">
+              "Aliquam ut tellus dignissim, cursus erat ultricies tellus cursus erat ultricies tellus… Nulla tempus sollicitudin mauris cursus dictum. Commodo laoreet semper lorem."
+              <br><span class="text-danger fw-bold">- BonBon Supper</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- CAROUSEL LOGOS -->
+    <div id="carouselLogos" class="carousel slide mt-5" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <div class="d-flex justify-content-around align-items-center">
+            <a href="#"><img src="./ALL-images/img(home)/2(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/3(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/4(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/2(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/3(Brands).jpg" alt=""></a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="d-flex justify-content-around align-items-center">
+            <a href="#"><img src="./ALL-images/img(home)/3(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/4(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/3(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/4(Brands).jpg" alt=""></a>
+            <a href="#"><img src="./ALL-images/img(home)/2(Brands).jpg" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <button  class="carousel-control-prev translate-middle-y mt-5" type="button" data-bs-target="#carouselLogos" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+      </button>
+      <button class="carousel-control-next translate-middle-y mt-5"  type="button" data-bs-target="#carouselLogos" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+      </button>
+    </div>
+    </div>
+  </div>
+  <!-- Footer Start -->
+<footer class="bg-light">
+  <!-- Top Section -->
+  <div class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <!-- Social Icons -->
+        <div class="col-md-3 d-flex align-items-center justify-content-center justify-content-md-start mb-3 mb-md-0">
+          <ul class="d-flex gap-3 list-unstyled m-0 fs-5">
+            <li><a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="#" class="text-white"><i class="bi bi-twitter"></i></a></li>
+            <li><a href="#" class="text-white"><i class="fas fa-rss"></i></a></li>
+            <li><a href="#" class="text-white"><i class="fab fa-google-plus-g"></i></a></li>
+            <li><a href="#" class="text-white"><i class="fab fa-pinterest"></i></a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-md-9">
+          <div class="d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center">
+              <img src="./ALL-images/email-footer.png" alt="email" class="rounded-circle me-3 border border-dark" width="47" height="47">
+              <div>
+                <h6 class="mb-1 text-uppercase">Sign up for our newsletter</h6>
+                <small>Duis at ante non massa consectetur iaculis id non tellus</small>
+              </div>
+            </div>
+            <form class="d-flex ms-3" role="form">
+              <input type="email" class="form-control form-control-sm me-2" placeholder="Your email">
+              <button type="submit" class="btn btn-sm btn-danger">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Middle Section -->
+  <div class="container py-4">
+    <div class="row">
+      <!-- Box Info -->
+      <div class="col-md-3">
+        <img src="./ALL-images/img(home)/theme_logo(Navbar).png" alt="logo" class="mb-2">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio pariatur aliquid accusantium.</p>
+      </div>
+
+      <!-- My Account -->
+      <div class="col-md-3">
+        <h6 class="text-uppercase">My Account</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-decoration-none text-dark">» Brands</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» Gift Certificates</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» Affiliates</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» Specials</a></li>
+        </ul>
+      </div>
+
+      <!-- Information -->
+      <div class="col-md-3">
+        <h6 class="text-uppercase">Information</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-decoration-none text-dark">» About Us</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» FAQ</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» Pricing Tables</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">» Terms And Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- About Us -->
+      <div class="col-md-3">
+        <h6 class="text-uppercase">About Us</h6>
+        <ul class="list-unstyled small">
+          <li><i class="fa fa-home me-1"></i> 42 avenue des Champs</li>
+          <li><i class="fa fa-envelope me-1"></i> example@yourcompany.com</li>
+          <li><i class="fa fa-phone me-1"></i> 0123456789</li>
+        </ul>
+        <div class="d-flex gap-2 mt-2">
+          <img src="./ALL-images/img(home)/payment-1(footer).png" alt="payment">
+          <img src="./ALL-images/img(home)/payment-2(footer).png" alt="payment">
+          <img src="./ALL-images/img(home)/payment-3(footer).png" alt="payment">
+          <img src="./ALL-images/img(home)/payment-4(footer).png" alt="payment">
+          <img src="./ALL-images/img(home)/payment-5(footer).png" alt="payment">
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="bg-light text-center py-3 small">
+    Teamwork group 2 © 2025 - 2026. All Rights Reserved.
+  </div>
+</footer>
+
+
+
+
+
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./enable-stuff.js"></script>
+<script>
+  window.addEventListener("load", function () {
+    document.getElementById("loader").style.display = "none";
+  });
+</script>
